@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowRight, Sparkles, Image as ImageIcon } from "lucide-react";
+import { ArrowRight, Sparkles } from "lucide-react";
 
 export default function Hero() {
   const handleScroll = (href: string) => {
@@ -103,38 +103,12 @@ export default function Hero() {
 
       {/* Content */}
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        {/* Profile Image Placeholder */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.8, delay: 0.1 }}
-          className="mb-8"
-        >
-          <div className="relative inline-block">
-            <div className="w-40 h-40 md:w-48 md:h-48 rounded-full overflow-hidden border-4 border-white/50 shadow-xl mx-auto">
-              {/* Replace the gradient div with an actual image: */}
-              {/* <Image src="/your-photo.jpg" alt="Sausan Aqiilah" fill className="object-cover" /> */}
-              <div className="w-full h-full bg-gradient-to-br from-[var(--color-primary)] via-[var(--color-secondary)] to-[var(--color-accent)] flex items-center justify-center">
-                <span className="font-heading text-4xl md:text-5xl font-bold text-white/80">
-                  SA
-                </span>
-              </div>
-            </div>
-            {/* Status indicator */}
-            <div className="absolute bottom-2 right-2 w-5 h-5 bg-green-400 rounded-full border-3 border-white" />
-          </div>
-          <p className="mt-4 text-sm text-[var(--color-text-secondary)] flex items-center justify-center gap-1">
-            <ImageIcon className="w-3 h-3" />
-            Add your photo to <code className="bg-white/50 px-1 rounded">public/your-photo.jpg</code>
-          </p>
-        </motion.div>
-
         {/* Greeting */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="mb-4"
+          className="mb-6"
         >
           <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass text-sm font-medium text-[var(--color-text-secondary)]">
             <Sparkles className="w-4 h-4 text-[var(--color-accent)]" />
@@ -182,10 +156,10 @@ export default function Hero() {
           className="flex flex-col sm:flex-row gap-4 justify-center items-center"
         >
           <button
-            onClick={() => handleScroll("#projects")}
+            onClick={() => handleScroll("#about")}
             className="btn-primary flex items-center gap-2 group"
           >
-            View Projects
+            About Me
             <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
           </button>
           <button

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { Heart, Coffee, Code, Users } from "lucide-react";
 
@@ -53,13 +54,16 @@ export default function About() {
             className="relative"
           >
             <div className="relative">
-              {/* Decorative Card */}
+              {/* Decorative Card with Image */}
               <div className="glass rounded-3xl p-8 shadow-[var(--shadow-glass)]">
-                {/* Avatar Placeholder */}
-                <div className="w-full aspect-square rounded-2xl bg-gradient-to-br from-[var(--color-primary)] via-[var(--color-secondary)] to-[var(--color-accent)] flex items-center justify-center mb-6">
-                  <span className="font-heading text-8xl font-bold text-white/80">
-                    SA
-                  </span>
+                {/* Profile Image */}
+                <div className="relative w-full aspect-square rounded-2xl overflow-hidden mb-6">
+                  <Image
+                    src="/sausan.jpg"
+                    alt="Sausan Aqiilah"
+                    fill
+                    className="object-cover"
+                  />
                 </div>
 
                 {/* Name Badge */}
